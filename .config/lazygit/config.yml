@@ -1,7 +1,9 @@
 git:
   diffRenderers:
+    - type: extDiff
+      command: "difft --color=always --background dark --context {{diffContext}}"
     - colorArg: always
-      command: delta --paging=never --side-by-side
+      command: "delta --dark --paging=never"
 gui:
   theme:
     activeBorderColor:
