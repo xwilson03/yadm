@@ -60,5 +60,9 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH="$PATH:$GOBIN"
 export PATH="/opt/nvim-linux-x86_64/bin:$PATH"
 
+export lazygit() {
+    [[ $PWD == $HOME ]] && yadm enter lazygit || lazygit
+}
+
 alias lg='lazygit'
 alias tmux='tmux attach-session || tmux'
