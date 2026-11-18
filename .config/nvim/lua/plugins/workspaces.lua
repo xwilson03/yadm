@@ -32,6 +32,9 @@ return {
                     silence_errors = true,
                     notify = false,
                 })
+                harpoon = require("harpoon")
+                harpoon.lists = {}
+                harpoon.data = require("harpoon.data").Data:new(harpoon.config)
             end,
         },
     },
