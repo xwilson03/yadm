@@ -101,3 +101,10 @@ vim.api.nvim_create_autocmd("CursorHold", {
     })
   end
 })
+
+-- Auto-jump to last cursor position on file open
+vim.api.nvim_create_autocmd("BufReadPost", {
+    callback = function()
+        vim.cmd('silent! normal! `"')
+    end
+})
