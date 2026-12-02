@@ -44,6 +44,19 @@ autoload -Uz compinit && compinit
 autoload -Uz promptinit && promptinit
 prompt pure
 
+
+zstyle ':prompt:pure:path' color white
+zstyle ':prompt:pure:git:branch' color 8
+zstyle ':prompt:pure:git:dirty' color yellow
+zstyle ':prompt:pure:git:action' color yellow
+zstyle ':prompt:pure:git:arrow' color cyan
+zstyle ':prompt:pure:git:stash' color cyan
+
+zstyle ':prompt:pure:prompt:success' color yellow
+zstyle ':prompt:pure:prompt:error' color red
+zstyle ':prompt:pure:execution_time' color yellow
+
+
 source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source ~/.zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
