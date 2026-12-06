@@ -1,0 +1,13 @@
+[Unit]
+Description=tmux server (restored by tmux-continuum)
+Documentation=man:tmux(1)
+
+[Service]
+Type=forking
+ExecStart=/usr/bin/env tmux start-server
+ExecStop=%h/.tmux/plugins/tmux-persist/scripts/save.sh
+ExecStop=/usr/bin/env tmux kill-server
+Restart=no
+
+[Install]
+WantedBy=default.target
