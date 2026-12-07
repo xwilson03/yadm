@@ -60,6 +60,8 @@ zstyle ':prompt:pure:execution_time' color yellow
 source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source ~/.zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
+export EDITOR=nvim
+
 export CGDB_DIR="$HOME/.config/cgdb"
 
 export BUN_INSTALL="$HOME/.bun"
