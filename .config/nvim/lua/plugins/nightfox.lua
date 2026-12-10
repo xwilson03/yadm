@@ -23,7 +23,7 @@ return {
             magenta = hsl(330,  30,  65),
         }
 
-        local bg = colors.black
+        local bg = colors.black:lighten(5)
         local fg = colors.white
 
         require('nightfox').setup({
