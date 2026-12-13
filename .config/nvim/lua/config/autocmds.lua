@@ -13,6 +13,20 @@ vim.api.nvim_create_autocmd("TermClose", {
     end,
 })
 
+-- Re-enter terminal mode on lazygit resurface
+vim.api.nvim_create_autocmd("BufEnter", {
+    callback = function(args)
+        if vim.bo[args.buf].buftype ~= "terminal" then return end
+        local name = vim.fn.fnamemodify(vim.api.nvim_buf_get_name(args.buf), ":t")
+        if not name:match("^lazygit") then return end
+        vim.schedule(function()
+            if vim.api.nvim_get_current_buf() == args.buf then
+                vim.cmd("startinsert")
+            end
+        end)
+    end,
+})
+
 -- Give terminals friendly, unique buffer names
 vim.api.nvim_create_autocmd("TermOpen", {
     callback = function()

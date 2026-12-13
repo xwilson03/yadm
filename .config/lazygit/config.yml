@@ -4,6 +4,9 @@ git:
       command: "difft --color=always --background dark --context {{diffContext}}"
     - colorArg: always
       command: "delta --dark --paging=never"
+
+promptToReturnFromSubprocess: false
+
 gui:
   theme:
     activeBorderColor:
